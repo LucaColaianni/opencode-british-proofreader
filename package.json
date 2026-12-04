@@ -1,0 +1,26 @@
+{
+  "name": "opencode-british-proofreader",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Offline British English proofreading for OpenCode TUI prompts",
+  "exports": {
+    "./tui": "./src/tui.tsx"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.4.4",
+    "harper.js": "3.2.0"
+  },
+  "devDependencies": {
+    "@opentui/core": "0.9.13",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  }
+}
